@@ -1,6 +1,7 @@
 This list is for 1.18, but can be used for 1.19 as well.
 
 ## Client-Sided Mods:
+
 Ambient Sounds
 Beehive Tooltips
 Better Advancements
