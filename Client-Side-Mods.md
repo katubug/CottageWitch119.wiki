@@ -3,6 +3,7 @@ This list is for 1.18, but can be used for 1.19 as well.
 ## Client-Sided Mods:
 
 * Ambient Sounds
+* Axolotl Bucket Fix
 * Beehive Tooltips
 * Better Advancements
 * Better F3
@@ -18,6 +19,7 @@ This list is for 1.18, but can be used for 1.19 as well.
 * Enchantment Descriptions
 * Entity Collision FPS Fix
 * Entity Culling
+* FancyMenu
 * Equipment Compare
 * Extreme Sound Muffler
 * Illuminations
@@ -54,12 +56,16 @@ This list is for 1.18, but can be used for 1.19 as well.
 * JEI Integration?
 * Just Enough Resources?
 * Observable
+* Pluto
+* Radon
 * Saturn
+* SmoothBoot?
 * Starlight (optional)
 * Xaero's
 
 ## Server only:
 * Clumps
+* AI Improvements (optional on client)
 
 ? = couldn't find info
 * = didn't look
