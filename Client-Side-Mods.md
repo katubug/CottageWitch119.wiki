@@ -1,4 +1,4 @@
-This list is for 1.18, but can be used for 1.19 as well.
+This list is updated for 1.19, but contains some mods from 1.18 as well.
 
 ## Client-Sided Mods:
 
@@ -6,22 +6,24 @@ This list is for 1.18, but can be used for 1.19 as well.
 * Axolotl Bucket Fix
 * Beehive Tooltips
 * Better Advancements
-* Better F3
+* Better F3 Plus
 * Better FPS Render Distance
 * Better Tags/Tips
 * Catalogue
 * Configured
 * ConnectedTexturesMod
 * Controlling
+* Craft Presence
 * Default Options
 * Drawer FPS*
 * Effective
 * Enchantment Descriptions
 * Entity Collision FPS Fix
 * Entity Culling
-* FancyMenu
 * Equipment Compare
 * Extreme Sound Muffler
+* FancyMenu
+* Farsight
 * Illuminations
 * ItemZoom
 * JEI Enchantment info?
@@ -31,8 +33,8 @@ This list is for 1.18, but can be used for 1.19 as well.
 * My Server Is Compatible*
 * Neko's Enchanted Books*
 * Notes
-* Oculus?
-* Oculus Flywheel?
+* Oculus
+* Oculus Flywheel
 * ReAuth
 * Rubidium?
 * Rubidium Extras?
@@ -45,7 +47,9 @@ This list is for 1.18, but can be used for 1.19 as well.
 * Canary
 * CleanCut
 * Clickable Advancements
+* Connectivity
 * Crafting Tweaks (optional)
+* Easier Sleeping
 * Fastload
 * Fastsuite
 * NBT Deadlock
@@ -64,8 +68,10 @@ This list is for 1.18, but can be used for 1.19 as well.
 * Xaero's
 
 ## Server only:
-* Clumps
 * AI Improvements (optional on client)
+* Chunk Sending
+* Clumps
+
 
 ? = couldn't find info
 * = didn't look
