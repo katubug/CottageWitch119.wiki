@@ -80,3 +80,7 @@
 * Tom's Simple Storage: https://www.curseforge.com/minecraft/texture-packs/toms-simple-storage-revamped
 * Building Gadgets: https://www.curseforge.com/minecraft/texture-packs/building-gadgets-create-like/screenshots
 * Aquaculture: https://www.planetminecraft.com/texture-pack/aquaculture-2-programmer-art/ (1.18 only)
+
+-------------------
+
+If your resource pack is listed here and you would prefer it not be included in the pack, please let me know and I'll remove it!
