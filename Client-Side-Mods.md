@@ -15,7 +15,6 @@ This list is updated for 1.19, but contains some mods from 1.18 as well.
 * Controlling
 * Craft Presence
 * Default Options
-* Drawer FPS*
 * Effective
 * Enchantment Descriptions
 * Entity Collision FPS Fix
@@ -28,16 +27,17 @@ This list is updated for 1.19, but contains some mods from 1.18 as well.
 * ItemZoom
 * JEI Enchantment info?
 * Jump Over Fences
-* LootBeams*
-* MouseTweaks*
+* LootBeams
+* MouseTweaks
 * My Server Is Compatible*
-* Neko's Enchanted Books*
+* Neko's Enchanted Books
 * Notes
 * Oculus
 * Oculus Flywheel
+* Overloaded Armor Bar
 * ReAuth
-* Rubidium?
-* Rubidium Extras?
+* Rubidium
+* Rubidium Extras
 * Sound Physics
 * Tips
 * Toast Control
