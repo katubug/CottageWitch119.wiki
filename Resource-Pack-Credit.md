@@ -48,7 +48,7 @@
 * 3D Furnace: https://www.planetminecraft.com/texture-pack/3d-wood-fire-furnace/
 * Enchanting Table: https://www.planetminecraft.com/texture-pack/antique-enchanting-table/
 * Stations (Crafting, Smithing, Cartography): https://www.planetminecraft.com/texture-pack/better-stations/
-* Stations (Smoker, Loom, Brewing Stand, Grindstone, Stonecutter, Cauldron): https://www.planetminecraft.com/texture-pack/furnace-to-3d-stove-no-optifine/
+* Stations (Barrel, Smoker, Loom, Brewing Stand, Grindstone, Stonecutter, Cauldron): https://www.planetminecraft.com/texture-pack/furnace-to-3d-stove-no-optifine/
 * Chests: https://www.planetminecraft.com/texture-pack/chests-reimagined/
 * Beacons: https://www.planetminecraft.com/texture-pack/fancy-beacon-1-15/
 * Spawners: https://www.planetminecraft.com/texture-pack/golden-spawners/
