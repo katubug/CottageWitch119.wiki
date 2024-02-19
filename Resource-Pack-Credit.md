@@ -1,6 +1,18 @@
 # What Resource Packs Should I Enable?
 We recommend enabling everything except the following, which are user-preference only:
-* List under construction.
+- Black Icons
+- Twilight Classic
+- Classic Icons
+- Create Legacy Copper
+- Katu's Carpets Alternate (you can add this if you want)
+- Quark Programmer Art
+- Programmer Art
+- Better Vanilla Gems
+- Emissive Better Vanilla Gems
+- Emissive Ores
+- Unlit Redstone Ores
+- Darker Ropes
+- White Icons
 
 
 ***
