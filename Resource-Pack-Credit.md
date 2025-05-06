@@ -61,7 +61,6 @@ The order in which you enable the resourcepacks should not matter, as they are e
 
 * Ladders: https://www.planetminecraft.com/texture-pack/rope-ladders-with-vines/
 * Shulker (Default, Yellow, Light Gray, Cyan, Magenta, Light Blue, Blue, Brown): https://www.planetminecraft.com/texture-pack/unique-shulker-skins/
-* Shulker (Gray, Orange, Purple): https://www.planetminecraft.com/texture-pack/os-shulkers-colorblind-friendly/
 * Shulker (Pink, Lime): https://www.planetminecraft.com/texture-pack/xksp-hollow-shulker/
 * Shulker (White): www.planetminecraft.com/mob-skin/multicolored-shulker
 * Shulker (Green): https://www.planetminecraft.com/texture-pack/decorative-shulker-boxes/
@@ -104,4 +103,4 @@ The order in which you enable the resourcepacks should not matter, as they are e
 
 -------------------
 
-If your resource pack is listed here and you would prefer it not be included in the pack, please let me know and I'll remove it!
+I have attempted to obtain permission to use all of the above files, but in many cases was unable to reach the authors. If your resource pack is listed here and you would prefer it not be included in the pack, please let me know and I'll remove it immediately! If you don't mind its inclusion, but want to be credited beyond this page, or have any other stipulations, please contact me and we can work something out. Thank you for your incredible work. :)
