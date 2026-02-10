@@ -13,13 +13,17 @@
 - Hide all removed recipes in JEI
 - Slow players holding 2 or more backpacks
 
-# How to make Backpacks Appear as Normal Loot
+# Make Backpacks Appear as Normal Loot
 In ⁨`Cottage Witch\kubejs\data`⁩ delete the **folder** named ⁨`sophisticatedbackpacks`⁩
+
+***
 
 # Make Backpacks Craftable 
 In ⁨`Cottage Witch\kubejs\server_scripts\recipes`⁩ open ⁨`reciperemoval.js`⁩ in a text document editor of your choice. Then remove this line: ⁨`{ output: 'sophisticatedbackpacks:backpack' }`⁩
 
-# Add in Stack Upgrades
+***
+
+# Add recipes for Stack Upgrades
 In ⁨`Cottage Witch\kubejs\server_scripts\recipes`⁩ open ⁨`reciperemoval.js`⁩ in a text document editor of your choice. Then remove these lines: ⁨```{ output: 'sophisticatedbackpacks:stack_upgrade_tier_2' },
 { output: 'sophisticatedbackpacks:stack_upgrade_tier_3' },
 { output: 'sophisticatedbackpacks:stack_upgrade_tier_4' },```⁩
@@ -28,7 +32,9 @@ In ⁨`Cottage Witch\kubejs\client_scripts`⁩ open ⁨`jeihide.js`⁩ in a text
 'sophisticatedbackpacks:stack_upgrade_tier_3',
 'sophisticatedbackpacks:stack_upgrade_tier_4',```⁩
 
-# Re-add other Backback Upgrades
+***
+
+# Re-add recipes for other Backback Upgrades
 In ⁨`Cottage Witch\kubejs\server_scripts\recipes`⁩ open ⁨`reciperemoval.js`⁩ in a text document editor of your choice. Then remove these lines: ⁨```{ output: 'sophisticatedbackpacks:advanced_deposit_upgrade' },
 { output: 'sophisticatedbackpacks:advanced_pump_upgrade' },
 { output: 'sophisticatedbackpacks:battery_upgrade' },
@@ -45,6 +51,8 @@ In ⁨`Cottage Witch\kubejs\client_scripts`⁩ open ⁨`jeihide.js`⁩ in a text
 'sophisticatedbackpacks:deposit_upgrade',
 'sophisticatedbackpacks:inception_upgrade',
 'sophisticatedbackpacks:pump_upgrade',```⁩
+
+***
 
 # After Saving Changes
 Re-log into the world or run ⁨`/reload`⁩!
