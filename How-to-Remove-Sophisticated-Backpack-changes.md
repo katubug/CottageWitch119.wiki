@@ -12,3 +12,39 @@
   - Pump Upgrade
 - Hide all removed recipes in JEI
 - Slow players holding 2 or more backpacks
+
+# How to make Backpacks Appear as Normal Loot
+In ⁨`Cottage Witch\kubejs\data`⁩ delete the **folder** named ⁨`sophisticatedbackpacks`⁩
+
+# Make Backpacks Craftable 
+In ⁨`Cottage Witch\kubejs\server_scripts\recipes`⁩ open ⁨`reciperemoval.js`⁩ in a text document editor of your choice. Then remove this line: ⁨`{ output: 'sophisticatedbackpacks:backpack' }`⁩
+
+# Add in Stack Upgrades
+In ⁨`Cottage Witch\kubejs\server_scripts\recipes`⁩ open ⁨`reciperemoval.js`⁩ in a text document editor of your choice. Then remove these lines: ⁨```{ output: 'sophisticatedbackpacks:stack_upgrade_tier_2' },
+{ output: 'sophisticatedbackpacks:stack_upgrade_tier_3' },
+{ output: 'sophisticatedbackpacks:stack_upgrade_tier_4' },```⁩
+## THEN to show these items in JEI again:
+In ⁨`Cottage Witch\kubejs\client_scripts`⁩ open ⁨`jeihide.js`⁩ in a text document editor of your choice. Then remove these lines: ⁨```'sophisticatedbackpacks:stack_upgrade_tier_2',
+'sophisticatedbackpacks:stack_upgrade_tier_3',
+'sophisticatedbackpacks:stack_upgrade_tier_4',```⁩
+
+# Re-add other Backback Upgrades
+In ⁨`Cottage Witch\kubejs\server_scripts\recipes`⁩ open ⁨`reciperemoval.js`⁩ in a text document editor of your choice. Then remove these lines: ⁨```{ output: 'sophisticatedbackpacks:advanced_deposit_upgrade' },
+{ output: 'sophisticatedbackpacks:advanced_pump_upgrade' },
+{ output: 'sophisticatedbackpacks:battery_upgrade' },
+{ output: 'sophisticatedbackpacks:deposit_upgrade' },
+{ output: 'sophisticatedbackpacks:inception_upgrade' },
+{ output: 'sophisticatedbackpacks:pump_upgrade' },```⁩
+
+*Note: The ⁨`sophisticatedbackpacks:xp_pump_upgrade`⁩ is in this script, but has a custom recipe, and requires the original recipe to be removed!* **Thus, this line does not need to be removed** unless you would like to use the original recipe.
+
+## THEN to show these items in JEI again:
+In ⁨`Cottage Witch\kubejs\client_scripts`⁩ open ⁨`jeihide.js`⁩ in a text document editor of your choice. Then remove these lines: ⁨```'sophisticatedbackpacks:advanced_deposit_upgrade',
+'sophisticatedbackpacks:advanced_pump_upgrade',
+'sophisticatedbackpacks:battery_upgrade',
+'sophisticatedbackpacks:deposit_upgrade',
+'sophisticatedbackpacks:inception_upgrade',
+'sophisticatedbackpacks:pump_upgrade',```⁩
+
+# After Saving Changes
+Re-log into the world or run ⁨`/reload`⁩!
