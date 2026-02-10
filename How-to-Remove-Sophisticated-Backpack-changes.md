@@ -1,0 +1,14 @@
+# Changes Cottage Witch made to Sophisticated Backpacks
+- Removed the Crafting Recipes for base backpacks
+- Added base backpacks as loot in End Cities
+- Removed backpacks as loot in other tables (dungeon, village, etc.)
+- Removed the Crafting Recipes for Stack Upgrades beyond tier 1
+- Removed the recipes for other upgrades
+  - Advanced Deposit Upgrade
+  - Advanced Pump Upgrade
+  - Battery Upgrade
+  - Deposit Upgrade
+  - Inception Upgrade
+  - Pump Upgrade
+- Hide all removed recipes in JEI
+- Slow players holding 2 or more backpacks
