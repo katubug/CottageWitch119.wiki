@@ -54,5 +54,17 @@ In ⁨`Cottage Witch\kubejs\client_scripts`⁩ open ⁨`jeihide.js`⁩ in a text
 
 ***
 
+# Slowness When Holding 2+ Backpacks
+In your singleplayer files go to `Cottage Witch\saves\<YOUR_WORLDNAME>\serverconfig` and open `sophisitcatedbacks-server.toml` in a text document editor of your choice.
+
+If you are managing a server, look for `<worldname>\serverconfig` instead.
+
+Scroll down to the section labelled `[server.nerfs]` and change `tooManyBackpacksSlowness = true` to `tooManyBackpacksSlowness = false`
+
+_Restart your game/server to apply this change._
+
+
+***
+
 # After Saving Changes
 Re-log into the world or run ⁨`/reload`⁩!
